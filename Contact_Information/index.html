@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Contact Info</title>
+
+    <link rel="stylesheet" href="./contact.css">
+</head>
+
+<body>
+
+    <form id="contactForm" action="./confirm.html" method="get">
+
+        <h1>My Contact Info</h1>
+
+        <div>
+            <label for="name">Name:</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                autofocus
+            >
+
+            <span id="name_error"></span>
+        </div>
+
+
+        <div>
+            <label for="email">E-Mail:</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+            >
+
+            <span id="email_error"></span>
+        </div>
+
+
+        <div>
+            <label for="phone">Mobile phone:</label>
+
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                placeholder="555-123-4567"
+            >
+
+            <span id="phone_error"></span>
+        </div>
+
+
+        <div>
+            <label for="zip">ZIP Code:</label>
+
+            <input
+                type="text"
+                id="zip"
+                name="zip"
+                pattern="[0-9]{5}"
+                maxlength="5"
+                required
+            >
+
+            <span id="zip_error"></span>
+        </div>
+
+
+        <div>
+            <label for="dob">Date of Birth:</label>
+
+            <input
+                type="date"
+                id="dob"
+                name="dob"
+                required
+            >
+
+            <span id="dob_error"></span>
+        </div>
+
+
+        <div class="buttons">
+
+            <button type="submit">
+                Save
+            </button>
+
+            <button type="reset">
+                Reset
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <script type="module" src="./contact.js"></script>
+
+</body>
+
+</html>
